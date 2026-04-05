@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EquipFlow — Equipment Financing Made Simple</title>
+  <meta name="description" content="Finance equipment for your restaurant or janitorial business. All credit scores welcome. Instant decisions up to $500,000. No hard credit pull.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Top Bar Ticker -->
+  <div class="top-bar">
+    <div class="ticker-wrap">
+      <div class="ticker">
+        <span class="ticker-item">&#9889; Instant Decisions Up to $500K</span>
+        <span class="ticker-item"><span class="dot"></span></span>
+        <span class="ticker-item">&#128274; No Hard Credit Pull</span>
+        <span class="ticker-item"><span class="dot"></span></span>
+        <span class="ticker-item">&#9989; All Credit Scores Welcome</span>
+        <span class="ticker-item"><span class="dot"></span></span>
+        <span class="ticker-item">&#128197; No Time in Business Required</span>
+        <span class="ticker-item"><span class="dot"></span></span>
+        <span class="ticker-item">&#128176; Pick Your Payments</span>
+        <span class="ticker-item"><span class="dot"></span></span>
+        <span class="ticker-item">&#127466;&#127480; Se Habla Espa&ntilde;ol</span>
+        <span class="ticker-item"><span class="dot"></span></span>
+        <span class="ticker-item">&#9889; Instant Decisions Up to $500K</span>
+        <span class="ticker-item"><span class="dot"></span></span>
+        <span class="ticker-item">&#128274; No Hard Credit Pull</span>
+        <span class="ticker-item"><span class="dot"></span></span>
+        <span class="ticker-item">&#9989; All Credit Scores Welcome</span>
+        <span class="ticker-item"><span class="dot"></span></span>
+        <span class="ticker-item">&#128197; No Time in Business Required</span>
+        <span class="ticker-item"><span class="dot"></span></span>
+        <span class="ticker-item">&#128176; Pick Your Payments</span>
+        <span class="ticker-item"><span class="dot"></span></span>
+        <span class="ticker-item">&#127466;&#127480; Se Habla Espa&ntilde;ol</span>
+        <span class="ticker-item"><span class="dot"></span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo"><span class="logo-icon">&#9670;</span> equip<span>flow</span></a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Solutions</a>
+        <a href="contact.html">Contact</a>
+        <a href="tel:8134006567" class="nav-phone">&#128222; (813) 400-6567</a>
+        <a href="contact.html#apply" class="btn btn-primary btn-sm">Apply Now</a>
+      </nav>
+      <button class="mobile-toggle" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Solutions</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html#apply" class="btn btn-primary">Apply Now</a>
+  </div>
+
+  <!-- Hero with Embedded Funnel -->
+  <section class="hero" id="heroSection">
+    <!-- Floating background icons -->
+    <div class="floating-icons" aria-hidden="true">
+      <span class="floating-icon icon-1">&#128295;</span>
+      <span class="floating-icon icon-2">&#127860;</span>
+      <span class="floating-icon icon-3">&#128176;</span>
+      <span class="floating-icon icon-4">&#9989;</span>
+      <span class="floating-icon icon-5">&#128200;</span>
+      <span class="floating-icon icon-6">&#9889;</span>
+    </div>
+    <div class="container">
+      <div class="hero-split-grid">
+        <!-- Left side: text -->
+        <div class="hero-content">
+          <div class="hero-badge">All Credit Scores Welcome</div>
+          <h1>Equipment financing<br><span class="accent">for your business.</span></h1>
+          <p class="hero-subtitle">The equipment you need to start or grow your business is now affordable. Fast approvals, flexible payments, no hard credit pull.</p>
+          <div class="hero-trust-pills">
+            <div class="hero-pill"><span>&#128274;</span> No Hard Credit Pull</div>
+            <div class="hero-pill"><span>&#9889;</span> Instant Decisions</div>
+            <div class="hero-pill"><span>&#9989;</span> All Credit Welcome</div>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="hero-stat-number" data-count="500" data-prefix="$" data-suffix="K">$0K</div>
+              <div class="hero-stat-label">Max Approval</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-number" data-count="24" data-suffix="hr">0hr</div>
+              <div class="hero-stat-label">Fast Decisions</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-number" data-count="0" data-prefix="$" data-suffix=" Down">$0 Down</div>
+              <div class="hero-stat-label">Options Available</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right side: funnel card -->
+        <div class="hero-funnel" id="funnelCard">
+          <div class="funnel-card">
+            <!-- Progress bar -->
+            <div class="funnel-progress-wrap">
+              <div class="funnel-progress-bar">
+                <div class="funnel-progress-fill" id="funnelProgressFill"></div>
+              </div>
+              <div class="funnel-step-counter" id="funnelStepCounter">Step 1 of 5</div>
+            </div>
+
+            <!-- Funnel steps -->
+            <div class="funnel-steps-container" id="funnelStepsContainer">
+
+              <!-- Step 1: How much financing -->
+              <div class="funnel-step active" data-step="1">
+                <h3 class="funnel-question">&#128176; How much equipment financing are you looking for?</h3>
+                <div class="funnel-options">
+                  <button class="funnel-option" data-value="Under $10K">Under $10K</button>
+                  <button class="funnel-option" data-value="$10K – $25K">$10K &ndash; $25K</button>
+                  <button class="funnel-option" data-value="$25K – $50K">$25K &ndash; $50K</button>
+                  <button class="funnel-option" data-value="$50K – $100K">$50K &ndash; $100K</button>
+                  <button class="funnel-option" data-value="$100K – $250K">$100K &ndash; $250K</button>
+                  <button class="funnel-option" data-value="$250K – $500K">$250K &ndash; $500K</button>
+                </div>
+              </div>
+
+              <!-- Step 2: Industry -->
+              <div class="funnel-step" data-step="2">
+                <button class="funnel-back" aria-label="Go back">&larr;</button>
+                <h3 class="funnel-question">&#127970; What industry is your business in?</h3>
+                <div class="funnel-options">
+                  <button class="funnel-option" data-value="Restaurant / Food Service">Restaurant / Food Service</button>
+                  <button class="funnel-option" data-value="Janitorial / Cleaning">Janitorial / Cleaning</button>
+                  <button class="funnel-option" data-value="Construction">Construction</button>
+                  <button class="funnel-option" data-value="Landscaping">Landscaping</button>
+                  <button class="funnel-option" data-value="Medical / Dental">Medical / Dental</button>
+                  <button class="funnel-option" data-value="Other">Other</button>
+                </div>
+              </div>
+
+              <!-- Step 3: Time in business -->
+              <div class="funnel-step" data-step="3">
+                <button class="funnel-back" aria-label="Go back">&larr;</button>
+                <h3 class="funnel-question">&#128336; How long has your business been operating?</h3>
+                <div class="funnel-options">
+                  <button class="funnel-option" data-value="Not yet started">Not yet started</button>
+                  <button class="funnel-option" data-value="Less than 1 year">Less than 1 year</button>
+                  <button class="funnel-option" data-value="1 – 2 years">1 &ndash; 2 years</button>
+                  <button class="funnel-option" data-value="2 – 5 years">2 &ndash; 5 years</button>
+                  <button class="funnel-option" data-value="5+ years">5+ years</button>
+                </div>
+              </div>
+
+              <!-- Step 4: Credit score -->
+              <div class="funnel-step" data-step="4">
+                <button class="funnel-back" aria-label="Go back">&larr;</button>
+                <h3 class="funnel-question">&#128200; What's your estimated credit score?</h3>
+                <div class="funnel-options">
+                  <button class="funnel-option" data-value="Below 550">Below 550</button>
+                  <button class="funnel-option" data-value="550 – 619">550 &ndash; 619</button>
+                  <button class="funnel-option" data-value="620 – 679">620 &ndash; 679</button>
+                  <button class="funnel-option" data-value="680 – 739">680 &ndash; 739</button>
+                  <button class="funnel-option" data-value="740+">740+</button>
+                  <button class="funnel-option" data-value="Not Sure">Not Sure</button>
+                </div>
+              </div>
+
+              <!-- Step 5: Contact form -->
+              <div class="funnel-step" data-step="5">
+                <button class="funnel-back" aria-label="Go back">&larr;</button>
+                <h3 class="funnel-question">&#9989; Almost done! Where should we send your approval?</h3>
+                <form class="funnel-form" id="funnelForm" action="https://formsubmit.co/inbound@go.nexus" method="POST">
+                  <input type="hidden" name="_subject" value="nexus:equipflo - Lander">
+                  <input type="hidden" name="_cc" value="vrgroupint@gmail.com">
+                  <input type="hidden" name="_template" value="table">
+                  <input type="hidden" name="_captcha" value="false">
+                  <input type="hidden" name="_next" value="https://equipflows.netlify.app/index.html?submitted=true">
+                  <input type="hidden" name="Financing Amount" id="hiddenAmount" value="">
+                  <input type="hidden" name="Industry" id="hiddenIndustry" value="">
+                  <input type="hidden" name="Business Age" id="hiddenAge" value="">
+                  <input type="hidden" name="Credit Score" id="hiddenCredit" value="">
+                  <div class="funnel-form-group">
+                    <input type="text" name="Full Name" placeholder="Full Name" required>
+                  </div>
+                  <div class="funnel-form-group">
+                    <input type="tel" name="Phone" placeholder="Phone Number" required>
+                  </div>
+                  <div class="funnel-form-group">
+                    <input type="email" name="Email" placeholder="Email Address" required>
+                  </div>
+                  <div class="funnel-form-group">
+                    <input type="text" name="Business Name" placeholder="Business Name" required>
+                  </div>
+                  <button type="submit" class="btn btn-peach funnel-submit">Get My Approval &rarr;</button>
+                </form>
+              </div>
+
+            </div>
+            <div class="funnel-footer">
+              <span>&#128274;</span> Your information is secure &amp; encrypted
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Bar / EquipFlow Advantage -->
+  <section class="trust-bar">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="label">The EquipFlow Advantage</span>
+        <h2>Why businesses choose us</h2>
+      </div>
+      <div class="trust-grid stagger">
+        <div class="trust-item">
+          <div class="trust-icon">&#128274;</div>
+          <h4>No Hard Credit Pull</h4>
+          <p>Check your options without impacting your credit score. We use a soft pull for initial applications.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">&#9989;</div>
+          <h4>All Credit Scores Welcome</h4>
+          <p>We look at the full picture, not just a number. Bad credit, no credit, or great credit — apply today.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">&#9889;</div>
+          <h4>Instant Decisions Up to $500K</h4>
+          <p>No waiting around. Get approved fast so you can get back to running your business.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">&#128197;</div>
+          <h4>No Time in Business Required</h4>
+          <p>Just getting started? No problem. We welcome startups and new businesses with open arms.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">&#128176;</div>
+          <h4>Pick Your Payments</h4>
+          <p>Choose a payment plan that fits your cash flow. Monthly, seasonal, or custom schedules available.</p>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">&#128200;</div>
+          <h4>Tax Benefits</h4>
+          <p>Equipment financing may qualify for Section 179 deductions — potentially write off the full cost this year.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="how-it-works">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="label">How It Works</span>
+        <h2>Get equipped in 4 simple steps</h2>
+        <p>From application to equipment delivery, we make the process seamless and fast.</p>
+      </div>
+      <div class="steps-grid stagger">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3>Apply Online</h3>
+          <p>Fill out our simple application in under 5 minutes. No paperwork, no hassle.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3>Get Approved</h3>
+          <p>Receive an instant decision with your approval amount and payment options.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3>Choose Equipment</h3>
+          <p>Select the equipment you need from any vendor or dealer of your choice.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <h3>Start Working</h3>
+          <p>We pay the vendor directly and your equipment is on its way.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="label">Why EquipFlow</span>
+        <h2>Built for businesses like yours</h2>
+        <p>Whether you're opening a new restaurant or scaling a cleaning operation, we make equipment financing accessible.</p>
+      </div>
+      <div class="features-grid stagger">
+        <div class="feature-card">
+          <div class="feature-icon blue">&#128640;</div>
+          <h3>Fast &amp; Simple</h3>
+          <p>No mountains of paperwork. Our streamlined application takes minutes, not days. Get a decision fast so you can move forward.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon peach">&#128178;</div>
+          <h3>Flexible Payments</h3>
+          <p>Choose the payment structure that works for your cash flow. Monthly, seasonal, or deferred options available.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon green">&#127919;</div>
+          <h3>Any Equipment</h3>
+          <p>From commercial ovens and walk-in coolers to floor scrubbers and pressure washers — if your business needs it, we finance it.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon blue">&#128101;</div>
+          <h3>All Credit Scores</h3>
+          <p>We look at the full picture, not just a number. Bad credit, limited history, or just starting out — you're welcome here.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon peach">&#128176;</div>
+          <h3>$0 Down Options</h3>
+          <p>Keep your capital where it belongs — in your business. We offer zero-down financing on qualifying equipment.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon green">&#128203;</div>
+          <h3>Tax Advantages</h3>
+          <p>Equipment financing may qualify for Section 179 deductions, letting you write off the full cost in the year of purchase.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Equipment Types -->
+  <section class="equipment">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="label">Industries We Serve</span>
+        <h2>Equipment for every operation</h2>
+        <p>We specialize in financing for restaurants, janitorial services, and other equipment-heavy businesses.</p>
+      </div>
+      <div class="equipment-grid stagger">
+        <div class="equipment-card">
+          <img src="https://images.unsplash.com/photo-1586511925558-a4c6376fe65f?w=600&q=80" alt="Restaurant kitchen equipment">
+          <div class="equipment-card-body">
+            <h3>Restaurant Equipment</h3>
+            <p>Ovens, fryers, refrigerators, prep tables, dishwashers, POS systems, and everything in between.</p>
+          </div>
+        </div>
+        <div class="equipment-card">
+          <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&q=80" alt="Janitorial and cleaning equipment">
+          <div class="equipment-card-body">
+            <h3>Janitorial Equipment</h3>
+            <p>Floor scrubbers, carpet extractors, pressure washers, vacuums, and commercial cleaning systems.</p>
+          </div>
+        </div>
+        <div class="equipment-card">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80" alt="Construction and industrial equipment">
+          <div class="equipment-card-body">
+            <h3>General Business</h3>
+            <p>Construction tools, landscaping gear, medical devices, salon equipment, and more.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid stagger">
+        <div class="stat-item">
+          <h3 data-count="500" data-prefix="$" data-suffix="K">$0K</h3>
+          <p>Maximum Financing</p>
+        </div>
+        <div class="stat-item">
+          <h3 data-count="5" data-suffix=" Min">0 Min</h3>
+          <p>Application Time</p>
+        </div>
+        <div class="stat-item">
+          <h3 data-count="100" data-suffix="%">0%</h3>
+          <p>Credit Scores Accepted</p>
+        </div>
+        <div class="stat-item">
+          <h3 data-count="0" data-prefix="$" data-suffix=" Down">$0 Down</h3>
+          <p>Options Available</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="label">Testimonials</span>
+        <h2>Trusted by business owners</h2>
+        <p>See why businesses choose EquipFlow for their equipment financing needs.</p>
+      </div>
+      <div class="testimonials-grid stagger">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>"Got approved in under an hour for the commercial oven we needed. The process was incredibly smooth and our payments fit perfectly into our budget."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MR</div>
+            <div>
+              <div class="testimonial-name">Maria R.</div>
+              <div class="testimonial-role">Restaurant Owner</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>"As a startup cleaning company, no one would finance us. EquipFlow got us the floor scrubbers we needed to land our first big contract."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">JT</div>
+            <div>
+              <div class="testimonial-name">James T.</div>
+              <div class="testimonial-role">Janitorial Services</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote>"The no hard credit pull was huge for me. I was worried about my score but they approved me same day. Highly recommend EquipFlow."</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">DL</div>
+            <div>
+              <div class="testimonial-name">David L.</div>
+              <div class="testimonial-role">Food Truck Owner</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="label">FAQ</span>
+        <h2>Common questions</h2>
+      </div>
+      <div class="faq-list fade-up">
+        <div class="faq-item">
+          <button class="faq-question">
+            What credit score do I need?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>We welcome all credit scores. Unlike traditional lenders, we look at your full financial picture, not just a number. Whether you have excellent credit, limited history, or past challenges, we have options for you.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Will applying affect my credit score?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>No. We use a soft credit pull for initial applications, which does not impact your credit score. A hard pull may only be required after you accept a financing offer.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            How much can I finance?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>We offer equipment financing up to $500,000. Your approval amount depends on your application details, but many businesses are approved for the full amount they need.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            How long does approval take?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Most applications receive a decision within minutes. In some cases, additional review may be needed, but we aim to have every application reviewed within 24 hours.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Do I need to be in business for a certain amount of time?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>No. We welcome startups and new businesses. There is no minimum time-in-business requirement to apply for equipment financing with EquipFlow.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            What types of equipment can I finance?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>We finance virtually any type of business equipment — restaurant gear, janitorial machines, construction tools, medical devices, salon equipment, and more. If it helps your business operate, we can likely finance it.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Are there tax benefits to financing equipment?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Yes. Equipment financing often qualifies for Section 179 tax deductions, which may allow you to deduct the full purchase price of qualifying equipment in the year it is placed in service. Consult your tax advisor for details.</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Can I choose my own vendor?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              <p>Absolutely. You choose the equipment and the vendor. Once approved, we pay the vendor directly so you can get your equipment as quickly as possible.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container fade-up">
+      <h2>Ready to get started?</h2>
+      <p>Apply in minutes. No hard credit pull. All credit scores welcome.</p>
+      <div class="cta-buttons">
+        <a href="contact.html#apply" class="btn btn-primary btn-lg">Apply Now</a>
+        <a href="tel:8134006567" class="btn btn-outline btn-lg">Call (813) 400-6567</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo"><span class="logo-icon">&#9670;</span> equip<span>flow</span></div>
+          <p>Equipment financing made simple. Fast approvals, flexible payments, all credit scores welcome.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Solutions</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Solutions</h4>
+          <a href="services.html">Restaurant Equipment</a>
+          <a href="services.html">Janitorial Equipment</a>
+          <a href="services.html">General Business</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="tel:8134006567">(813) 400-6567</a>
+          <a href="mailto:info@equipflow.co">info@equipflow.co</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 EquipFlow. All rights reserved.</p>
+        <div>
+          <a href="#">Privacy Policy</a> &nbsp;&middot;&nbsp; <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
