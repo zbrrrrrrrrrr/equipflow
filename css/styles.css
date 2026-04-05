@@ -1686,6 +1686,111 @@ section {
   margin-bottom: 8px;
 }
 
+/* ---------- Comparison Table ---------- */
+.comparison-table {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.comparison-table table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: 700px;
+}
+
+.comparison-table thead th {
+  padding: 24px 20px;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--black);
+  background: var(--off-white);
+  border-bottom: 2px solid rgba(0,0,0,0.06);
+  vertical-align: bottom;
+}
+
+.comparison-table thead th:first-child {
+  background: transparent;
+  border-bottom: 2px solid rgba(0,0,0,0.06);
+}
+
+.th-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.th-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+.th-icon.blue { background: var(--blue-light); }
+.th-icon.peach { background: var(--peach-light); }
+.th-icon.green { background: var(--green-light); }
+
+.th-highlight {
+  background: var(--blue-pale) !important;
+  position: relative;
+}
+
+.th-badge {
+  display: inline-block;
+  background: var(--peach);
+  color: var(--white);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+}
+
+.comparison-table tbody td {
+  padding: 16px 20px;
+  text-align: center;
+  font-size: 0.9375rem;
+  color: var(--dark-gray);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+  vertical-align: middle;
+}
+
+.comparison-table tbody td strong {
+  color: var(--black);
+  font-weight: 600;
+}
+
+.row-label {
+  text-align: left !important;
+  font-weight: 600 !important;
+  color: var(--black) !important;
+  background: var(--off-white);
+  white-space: nowrap;
+}
+
+.td-highlight {
+  background: var(--blue-pale);
+}
+
+.comparison-table tbody tr:hover td {
+  background: rgba(0,113,227,0.02);
+}
+
+.comparison-table tbody tr:hover .td-highlight {
+  background: rgba(0,113,227,0.06);
+}
+
+.comparison-table tbody tr:hover .row-label {
+  background: var(--light-gray);
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 1024px) {
   .hero-split-grid {
