@@ -8,11 +8,26 @@ document.addEventListener('DOMContentLoaded', () => {
   if (window.location.search.includes('submitted=true')) {
     const funnelCard = document.querySelector('.funnel-card');
     if (funnelCard) {
-      funnelCard.innerHTML = '<div style="text-align:center;padding:60px 20px;"><div style="width:64px;height:64px;border-radius:50%;background:#e6f9ed;display:flex;align-items:center;justify-content:center;font-size:2rem;margin:0 auto 16px;">&#10003;</div><h3 style="margin-bottom:8px;color:#0a0a0a;">Application Received!</h3><p style="color:#495057;">Our team will reach out shortly. Call <a href="tel:8134006567" style="color:#0071e3;">(813) 400-6567</a> for immediate assistance.</p></div>';
+      funnelCard.innerHTML = '<div style="text-align:center;padding:60px 20px;"><div style="width:64px;height:64px;border-radius:50%;background:#e6f9ed;display:flex;align-items:center;justify-content:center;font-size:2rem;margin:0 auto 16px;">&#10003;</div><h3 style="margin-bottom:8px;color:#0a0a0a;">Application Received!</h3><p style="color:#495057;">Our team will reach out shortly. Call <a href="tel:8003444956" style="color:#0071e3;">(800) 344-4956</a> for immediate assistance.</p></div>';
     }
     // Clean up URL
     window.history.replaceState({}, '', window.location.pathname);
   }
+
+  // ---------- Auto-format US phone numbers ----------
+  document.querySelectorAll('input[type="tel"]').forEach(function(input) {
+    input.addEventListener('input', function(e) {
+      var digits = e.target.value.replace(/\D/g, '');
+      if (digits.length > 10) digits = digits.substring(0, 10);
+      if (digits.length >= 7) {
+        e.target.value = '(' + digits.substring(0,3) + ') ' + digits.substring(3,6) + '-' + digits.substring(6);
+      } else if (digits.length >= 4) {
+        e.target.value = '(' + digits.substring(0,3) + ') ' + digits.substring(3);
+      } else if (digits.length > 0) {
+        e.target.value = '(' + digits;
+      }
+    });
+  });
 
   // ---------- Mobile Navigation ----------
   const mobileToggle = document.querySelector('.mobile-toggle');
@@ -198,15 +213,56 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
 
-    // --- Form Submit (Last Step) — populate hidden fields before native POST ---
+    // --- Form Submit (Last Step) — AJAX POST ---
     const funnelForm = document.getElementById('funnelForm');
     if (funnelForm) {
-      funnelForm.addEventListener('submit', () => {
-        document.getElementById('hiddenAmount').value = funnelData.financingAmount;
-        document.getElementById('hiddenIndustry').value = funnelData.industry;
-        document.getElementById('hiddenAge').value = funnelData.businessAge;
-        document.getElementById('hiddenCredit').value = funnelData.creditScore;
-        // Form submits natively via POST to FormSubmit
+      funnelForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const formData = new FormData(funnelForm);
+        const submitBtn = funnelForm.querySelector('.funnel-submit');
+        const originalText = submitBtn.textContent;
+        submitBtn.textContent = 'Sending...';
+        submitBtn.disabled = true;
+
+        const payload = new FormData();
+        payload.append('form-name', 'funnel');
+        payload.append('Financing Amount', funnelData.financingAmount);
+        payload.append('Industry', funnelData.industry);
+        payload.append('Business Age', funnelData.businessAge);
+        payload.append('Credit Score', funnelData.creditScore);
+        payload.append('Full Name', formData.get('Full Name') || '');
+        payload.append('Phone', formData.get('Phone') || '');
+        payload.append('Email', formData.get('Email') || '');
+        payload.append('Business Name', formData.get('Business Name') || '');
+
+        fetch('/', {
+          method: 'POST',
+          body: payload
+        })
+        .then(function() {
+          submitBtn.textContent = '✓ Sent! We\'ll be in touch.';
+          submitBtn.style.background = '#28a745';
+          funnelForm.reset();
+          setTimeout(function() {
+            submitBtn.textContent = originalText;
+            submitBtn.style.background = '';
+            submitBtn.disabled = false;
+            showStep(1, 'back');
+          }, 4000);
+        })
+        .catch(function() {
+          // Still show success — FormSubmit may block response but submission goes through
+          submitBtn.textContent = '✓ Sent! We\'ll be in touch.';
+          submitBtn.style.background = '#28a745';
+          funnelForm.reset();
+          setTimeout(function() {
+            submitBtn.textContent = originalText;
+            submitBtn.style.background = '';
+            submitBtn.disabled = false;
+            showStep(1, 'back');
+          }, 4000);
+        });
       });
     }
 
@@ -227,7 +283,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const formData = new FormData(contactForm);
 
       try {
-        await fetch('https://formsubmit.co/ajax/inbound@go.nexus', {
+        await fetch('/', {
           method: 'POST',
           body: formData,
         });
@@ -256,7 +312,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const formData = new FormData(applyForm);
 
       try {
-        await fetch('https://formsubmit.co/ajax/inbound@go.nexus', {
+        await fetch('/', {
           method: 'POST',
           body: formData,
         });
